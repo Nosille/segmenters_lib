@@ -2,12 +2,12 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/euclidean_segmenter.hpp"
+#include "segmenters_lib/euclidean_segmenter.hpp"
 
 #include <pcl/filters/extract_indices.h>  // pcl::ExtractIndices
 #include <ros/ros.h>
 
-#include "common/time.hpp"  // common::Clock
+#include "common_lib/time.hpp"  // common::Clock
 
 namespace autosense {
 namespace segmenter {

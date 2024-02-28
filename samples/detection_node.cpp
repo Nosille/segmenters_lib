@@ -10,14 +10,14 @@
 #include <visualization_msgs/MarkerArray.h>
 #include <memory>
 
-#include "common/color.hpp"
-#include "common/parameter.hpp"  // common::getSegmenterParams
-#include "common/publisher.hpp"  // common::publishCloud
-#include "common/time.hpp"       // common::Clock
-#include "common/types/type.h"   // PointICloudPtr
-#include "object_builders/object_builder_manager.hpp"
-#include "roi_filters/roi.hpp"               // roi::applyROIFilter
-#include "segmenters/segmenter_manager.hpp"  // segmenter::createGroundSegmenter
+#include "common_lib/color.hpp"
+#include "common_lib/parameter.hpp"  // common::getSegmenterParams
+#include "common_lib/publisher.hpp"  // common::publishCloud
+#include "common_lib/time.hpp"       // common::Clock
+#include "common_lib/types/type.h"   // PointICloudPtr
+#include "object_builders_lib/object_builder_manager.hpp"
+#include "roi_filters_lib/roi.hpp"               // roi::applyROIFilter
+#include "segmenters_lib/segmenter_manager.hpp"  // segmenter::createGroundSegmenter
 
 using namespace autosense;  // NOLINT
 

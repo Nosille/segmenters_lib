@@ -2,14 +2,14 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/region_euclidean_segmenter.hpp"
-#include "object_builders/object_builder_manager.hpp"  // object_builder::createObjectBuilder()
+#include "segmenters_lib/region_euclidean_segmenter.hpp"
+#include "object_builders_lib/object_builder_manager.hpp"  // object_builder::createObjectBuilder()
 
 #include <ros/ros.h>
 
-#include "common/bounding_box.hpp"
-#include "common/geometry.hpp"  // common::geometry::calcCylinderDist
-#include "common/time.hpp"      // common::Clock
+#include "common_lib/bounding_box.hpp"
+#include "common_lib/geometry.hpp"  // common::geometry::calcCylinderDist
+#include "common_lib/time.hpp"      // common::Clock
 
 namespace autosense {
 namespace segmenter {

@@ -2,9 +2,9 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/region_growing_segmenter.hpp"
+#include "segmenters_lib/region_growing_segmenter.hpp"
 
-#include "common/time.hpp"
+#include "common_lib/time.hpp"
 
 namespace autosense {
 namespace segmenter {

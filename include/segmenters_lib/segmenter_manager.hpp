@@ -8,18 +8,18 @@
 #include <ros/ros.h>
 #include <memory>
 
-#include "common/types/type.h"
+#include "common_lib/types/type.h"
 
-#include "segmenters/base_segmenter.hpp"
+#include "segmenters_lib/base_segmenter.hpp"
 // ground segmenters
-#include "segmenters/ground_plane_fitting_segmenter.hpp"
-#include "segmenters/ground_ransac_segmenter.hpp"
-#include "segmenters/ground_progressive_morphological_filter.hpp"
+#include "segmenters_lib/ground_plane_fitting_segmenter.hpp"
+#include "segmenters_lib/ground_ransac_segmenter.hpp"
+#include "segmenters_lib/ground_progressive_morphological_filter.hpp"
 // non-ground segmenters
-#include "segmenters/don_segmenter.hpp"
-#include "segmenters/euclidean_segmenter.hpp"
-#include "segmenters/region_euclidean_segmenter.hpp"
-#include "segmenters/region_growing_segmenter.hpp"
+#include "segmenters_lib/don_segmenter.hpp"
+#include "segmenters_lib/euclidean_segmenter.hpp"
+#include "segmenters_lib/region_euclidean_segmenter.hpp"
+#include "segmenters_lib/region_growing_segmenter.hpp"
 
 namespace autosense {
 namespace segmenter {

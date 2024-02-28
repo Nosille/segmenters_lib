@@ -9,8 +9,8 @@
 #include <string>
 #include <vector>
 
-#include "common/types/type.h"
-#include "segmenters/base_segmenter.hpp"
+#include "common_lib/types/type.h"
+#include "segmenters_lib/base_segmenter.hpp"
 
 namespace autosense {
 namespace segmenter {

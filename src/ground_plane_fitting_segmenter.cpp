@@ -2,15 +2,15 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/ground_plane_fitting_segmenter.hpp"
+#include "segmenters_lib/ground_plane_fitting_segmenter.hpp"
 
 #include <ros/ros.h>
 
 #include <pcl/filters/extract_indices.h>  // pcl::ExtractIndices
 #include <pcl/io/io.h>                    // pcl::copyPointCloud
 
-#include "common/common.hpp"  // common::sortByAxisZAsc
-#include "common/time.hpp"    // common::Clock
+#include "common_lib/common.hpp"  // common::sortByAxisZAsc
+#include "common_lib/time.hpp"    // common::Clock
 
 namespace autosense {
 namespace segmenter {

@@ -9,7 +9,7 @@
 #include <pcl/segmentation/extract_clusters.h>  // pcl::EuclideanClusterExtraction
 #include <string>
 #include <vector>
-#include "segmenters/base_segmenter.hpp"
+#include "segmenters_lib/base_segmenter.hpp"
 
 namespace autosense {
 namespace segmenter {

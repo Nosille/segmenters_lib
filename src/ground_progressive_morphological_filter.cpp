@@ -2,7 +2,7 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/ground_progressive_morphological_filter.hpp"
+#include "segmenters_lib/ground_progressive_morphological_filter.hpp"
 #include <pcl/filters/statistical_outlier_removal.h>
 
 #include <ros/ros.h>
@@ -11,7 +11,7 @@
 #include <pcl/filters/extract_indices.h>        // pcl::ExtractIndices
 #include <pcl/io/io.h>                          // pcl::copyPointCloud
 
-#include "common/time.hpp"  // common::Clock
+#include "common_lib/time.hpp"  // common::Clock
 
 namespace autosense {
 namespace segmenter {

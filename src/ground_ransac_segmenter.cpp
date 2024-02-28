@@ -2,7 +2,7 @@
  * Copyright (C) 2019 by AutoSense Organization. All rights reserved.
  * Gary Chan <chenshj35@mail2.sysu.edu.cn>
  */
-#include "segmenters/ground_ransac_segmenter.hpp"
+#include "segmenters_lib/ground_ransac_segmenter.hpp"
 
 #include <ros/ros.h>
 
@@ -12,7 +12,7 @@
 #include <pcl/sample_consensus/method_types.h>  // pcl::SAC_RANSAC
 #include <pcl/sample_consensus/model_types.h>   // pcl::SACMODEL_PLANE
 
-#include "common/time.hpp"  // common::Clock
+#include "common_lib/time.hpp"  // common::Clock
 
 namespace autosense {
 namespace segmenter {

@@ -10,8 +10,8 @@
 #include <string>
 #include <vector>
 
-#include "object_builders/base_object_builder.hpp"  // object_builder::BaseObjectBuilder
-#include "segmenters/base_segmenter.hpp"
+#include "object_builders_lib/base_object_builder.hpp"  // object_builder::BaseObjectBuilder
+#include "segmenters_lib/base_segmenter.hpp"
 
 namespace autosense {
 namespace segmenter {

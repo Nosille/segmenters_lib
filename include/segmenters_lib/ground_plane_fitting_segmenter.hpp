@@ -9,7 +9,7 @@
 #include <string>
 #include <vector>
 
-#include "segmenters/base_segmenter.hpp"
+#include "segmenters_lib/base_segmenter.hpp"
 
 namespace autosense {
 namespace segmenter {

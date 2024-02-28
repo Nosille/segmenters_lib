@@ -5,7 +5,7 @@
 #ifndef SEGMENTERS_INCLUDE_SEGMENTERS_DON_SEGMENTER_HPP_
 #define SEGMENTERS_INCLUDE_SEGMENTERS_DON_SEGMENTER_HPP_
 
-#include "segmenters/base_segmenter.hpp"
+#include "segmenters_lib/base_segmenter.hpp"
 
 #include <pcl/features/don.h>            // pcl::DifferenceOfNormalsEstimation
 #include <pcl/features/normal_3d_omp.h>  // pcl::NormalEstimationOMP
